@@ -66,7 +66,7 @@
 .form-field .optional {
   font-weight: 400;
   text-transform: none;
-  color: #999999;
+  color: #6B6B6B; /* 5.3:1 on white (was #999, 2.8:1) */
   font-size: 12px;
 }
 
@@ -273,6 +273,11 @@
 
   .form-row--inline {
     flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-row--inline .form-field {
+    flex: 0 0 auto;
   }
 
   .form-row--inline .form-submit {

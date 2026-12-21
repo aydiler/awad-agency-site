@@ -572,7 +572,7 @@ p {
   font-family: 'Lora', Georgia, "Times New Roman", serif;
   font-size: 18px;
   font-weight: 700;
-  color: #E8534A;
+  color: #EE6A62; /* 5.2:1 on the #222 footer (was #E8534A, 4.37:1) */
   margin-bottom: 14px;
 }
 
